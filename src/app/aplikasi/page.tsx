@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, Smartphone } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Smartphone } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Aplikasi HiLaw (Prototipe)",
@@ -22,20 +22,33 @@ export default function Page() {
         </div>
       </div>
       <div className="container section app-prototype">
-        <div className="store-preview">
+        {/* Mockup links to the store home pages; HiLaw itself is not listed there yet. */}
+        <a
+          className="store-preview"
+          href="https://play.google.com/store"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <Smartphone size={34} />
           <div>
             <strong>Google Play · Android</strong>
             <p>Status: prototipe, belum dirilis.</p>
           </div>
-        </div>
-        <div className="store-preview">
+          <ArrowUpRight size={20} aria-hidden="true" />
+        </a>
+        <a
+          className="store-preview"
+          href="https://www.apple.com/app-store/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <Smartphone size={34} />
           <div>
             <strong>App Store · iOS</strong>
             <p>Status: prototipe, belum dirilis.</p>
           </div>
-        </div>
+          <ArrowUpRight size={20} aria-hidden="true" />
+        </a>
         <p>
           Semua fitur, mulai dari chatbot, pencarian pengacara, konsultasi chat,
           hingga top up Poin, sudah bisa dicoba lewat versi web yang juga
