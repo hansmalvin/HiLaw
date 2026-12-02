@@ -942,10 +942,22 @@ details p {
   border: 1px solid var(--border);
   border-radius: 12px;
   background: var(--surface);
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s,
+    translate 0.2s;
+}
+.store-preview:hover {
+  border-color: var(--accent);
+  box-shadow: 0 8px 20px #51443b14;
+  translate: 0 -2px;
 }
 .store-preview svg {
   color: var(--secondary);
   flex: none;
+}
+.store-preview > svg:last-child {
+  margin-left: auto;
 }
 .store-preview p {
   margin: 2px 0 0;

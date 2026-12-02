@@ -678,9 +678,9 @@
     "semantic_hash": ""
   },
   "src/app/aplikasi/page.tsx": {
-    "mtime": 1796199039.047088,
-    "seen": 1796199295.2688453,
-    "ast_hash": "1d08e73cdefd22fa755e238a696cee13",
+    "mtime": 1796202460.9060118,
+    "seen": 1796202527.1595905,
+    "ast_hash": "cb136eed7f6217c8fc86d905ef240a90",
     "semantic_hash": ""
   },
   "backend/package-lock.json": {
