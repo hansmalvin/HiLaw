@@ -31,6 +31,8 @@ import {
   Clock,
   ChevronRight,
   CircleCheck,
+  Play,
+  Apple,
 } from "lucide-react";
 import {
   categories,
@@ -436,6 +438,23 @@ export function Footer() {
             <br />
             ketenangan hukum Anda.
           </p>
+          {/* Mockup badges: the app is not in any store yet, so both open the prototype page. */}
+          <div className="store-badges" aria-label="Unduh aplikasi (prototipe)">
+            <Link href="/aplikasi" className="store-badge">
+              <Play size={22} fill="currentColor" />
+              <span>
+                <small>Dapatkan di</small>
+                Google Play
+              </span>
+            </Link>
+            <Link href="/aplikasi" className="store-badge">
+              <Apple size={22} />
+              <span>
+                <small>Unduh di</small>
+                App Store
+              </span>
+            </Link>
+          </div>
         </div>
         <div>
           <strong>Jelajahi HiLaw</strong>

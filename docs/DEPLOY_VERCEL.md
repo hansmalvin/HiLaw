@@ -89,8 +89,8 @@ Backend hanya menerima request dari satu origin, yaitu `FRONTEND_URL`.
 
 Di <https://dashboard.sandbox.midtrans.com> → **Settings → Payment** (atau *Configuration*):
 
-- **Payment Notification URL:** `https://<domain-backend>/api/payments/midtrans/notification`
-- **Finish Redirect URL:** `https://<domain-frontend>/customer/top-up`
+- **Payment Notification URL:** `https://hi-law-9mqr.vercel.app/api/payments/midtrans/notification`
+- **Finish Redirect URL:** `https://hi-law-uj8f.vercel.app/customer/top-up`
 
 Klik *Test notification*. Jika `200`, webhook sudah tersambung. Sejak itu pembayaran VA/QRIS yang
 dilunasi belakangan langsung menambah Poin tanpa customer menekan "Cek status".
